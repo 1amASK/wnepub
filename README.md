@@ -2,6 +2,8 @@
 
 Build verified EPUB 3 files from web novel pages, including cover art, inline illustrations, and incremental chapter updates.
 
+![wnepub EPUB output and CLI preview](assets/preview.png)
+
 `wnepub` downloads a book's metadata and chapters, cleans the chapter HTML, embeds images, and writes a mobile-friendly EPUB 3. Every build is checked automatically. A compatibility wrapper, `make-epub`, calls the same command.
 
 ## Install
