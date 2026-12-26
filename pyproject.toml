@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wnepub"
+version = "1.0.0"
+description = "CLI toolkit for building verified EPUB 3 files from web novels with cover art, inline images, and incremental chapter updates."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "1amASK" }]
+keywords = ["epub", "web-novel", "ebook", "cli"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Topic :: Text Processing",
+]
+dependencies = [
+  "requests",
+  "lxml",
+  "beautifulsoup4",
+  "Pillow",
+  "trafilatura",
+]
+
+[project.optional-dependencies]
+lncrawl = ["lightnovel-crawler"]
+
+[project.scripts]
+wnepub = "wnepub.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/1amASK/wnepub"
+
+[tool.setuptools.packages.find]
+include = ["wnepub*"]

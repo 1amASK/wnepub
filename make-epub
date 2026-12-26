@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Compatibility wrapper around the wnepub console script.
+# Prefer `wnepub` after installation. This script keeps the older command name.
+set -euo pipefail
+
+if command -v wnepub >/dev/null 2>&1; then
+  exec wnepub "$@"
+fi
+
+exec python3 -m wnepub "$@"
